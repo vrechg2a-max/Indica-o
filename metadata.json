@@ -1,0 +1,6 @@
+{
+  "name": "SGI Legislativo — Gestão de Indicações Municipais",
+  "description": "Sistema gerencial para controle, acompanhamento de execução, evidências fotográficas e relatórios de indicações legislativas de vereadores em Secretarias Municipais.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
